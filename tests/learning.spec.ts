@@ -70,3 +70,11 @@ test('retry a step without revealing the answer', async ({ page }) => {
   await expect(page.getByText('1 / 5 steps')).toBeVisible();
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 });
+
+test('StepCoach opens directly and switches exercises', async ({page}) => {
+  await page.goto('/?stepcoach');
+  await expect(page.getByRole('heading',{name:'StepCoach'})).toBeVisible({timeout:1500});
+  await page.getByLabel('New total').fill('6');
+  await page.getByLabel('Exercise').selectOption({index:1});
+  await expect(page.getByLabel('New total')).toHaveValue('');
+});

@@ -2,7 +2,7 @@
 
 Predict a loop, reveal its variable trace, and explain the first difference between two versions. A free, browser-local practice bench for beginner programmers.
 
-For VentureForge, Step Coach adds two predictions per iteration. Choose **Trace without prediction**, enter a new total and next i, then **Check step**. Incorrect guesses keep the row hidden. The original simulator, comparison and receipt predate the event. See the [business brief](public/brief.html).
+[StepCoach](https://rushtanu14.github.io/looplens/?stepcoach) is a dedicated three-exercise trainer for VentureForge. [Watch the demo](https://rushtanu14.github.io/looplens/stepcoach.mp4). The integrated coach adds two predictions per iteration. Choose **Trace without prediction**, enter a new total and next i, then **Check step**. Incorrect guesses keep the row hidden. The original simulator, comparison and receipt predate the event. See the [business brief](public/brief.html).
 
 ## Run and verify
 

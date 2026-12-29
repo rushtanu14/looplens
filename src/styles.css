@@ -1280,3 +1280,10 @@ th {
 .coach input { width: 100%; min-width: 0; padding: 8px; border: 1px solid var(--muted); border-radius: 6px; }
 .coach button { background: var(--accent); color: var(--ink); padding: 10px 16px; border-radius: 6px; }
 .coach span:not(:empty) { display: block; margin-top: 10px; }
+main.practice { display:block; max-width:660px; width:92%; margin: 3vh auto; line-height:1.5; }
+.practice h1 { font-size:clamp(36px,6vw,60px); margin:4px 0; }
+.practice pre { background:#092131; color:#c7f950; padding:18px; border-radius:12px; overflow:auto; font: 16px/1.5 "Geist Mono",monospace; }
+.practice select { width:auto; margin-left:8px; }
+.practice .coach { margin:12px 0; border-radius:12px; }
+.practice > button { padding:8px 14px; border:1px solid var(--muted); border-radius:6px; }
+.practice a { color:#075871; }
