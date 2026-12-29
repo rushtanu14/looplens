@@ -77,3 +77,29 @@ describe("learning flow", () => {
     expect(screen.getByText("Your own experiment")).toBeInTheDocument();
   });
 });
+
+it("coaches each variable separately and advances only on a correct pair", async () => {
+  const user = userEvent.setup();
+  render(<App />);
+  await user.click(screen.getByText("Trace without prediction"));
+  const check = () => user.click(screen.getByText("Check step"));
+  await check();
+  expect(screen.getByText(/Enter two/)).toBeVisible();
+  const total = screen.getByLabelText("New total");
+  const next = screen.getByLabelText("Next i");
+  await user.type(total, "1");
+  await user.type(next, "0");
+  await check();
+  expect(screen.getByText(/Add the current/)).toBeVisible();
+  await user.clear(total);
+  await user.type(total, "0");
+  await check();
+  expect(screen.getByText(/Total is right/)).toBeVisible();
+  await user.clear(next);
+  await user.type(next, "1");
+  await check();
+  expect(screen.getByText("1 / 5 steps")).toBeVisible();
+  expect(screen.getByLabelText("Next i")).toHaveValue("");
+  await user.click(screen.getByRole("button", { name: "Finish trace" }));
+  expect(screen.queryByText("Check step")).toBeNull();
+});

@@ -1273,3 +1273,10 @@ th {
     transform: none !important;
   }
 }
+
+.coach { color: var(--ink); padding: 16px; border-block: 1px solid var(--line); background: var(--paper); }
+.coach > div { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; margin-top: 10px; }
+.coach label { display: grid; gap: 4px; flex: 1 1 90px; min-width: 0; font-size: .875rem; }
+.coach input { width: 100%; min-width: 0; padding: 8px; border: 1px solid var(--muted); border-radius: 6px; }
+.coach button { background: var(--accent); color: var(--ink); padding: 10px 16px; border-radius: 6px; }
+.coach span:not(:empty) { display: block; margin-top: 10px; }

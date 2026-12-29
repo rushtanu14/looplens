@@ -2,7 +2,7 @@
 
 Predict a loop, reveal its variable trace, and explain the first difference between two versions. A free, browser-local practice bench for beginner programmers.
 
-Built for [Next Byte Hacks: V4](https://next-byte-hacks-v4.devpost.com/). New work began September 13, 2026 Pacific. Registered as a solo project on September 19; the Devpost entry remains a draft pending public release links and final review. The current operational deadline is September 30 at 8:45 PM PDT. Event evidence and external release steps live in [the batch brief](../2026-09-13-build-batch/README.md).
+For VentureForge, Step Coach adds two predictions per iteration. Choose **Trace without prediction**, enter a new total and next i, then **Check step**. Incorrect guesses keep the row hidden. The original simulator, comparison and receipt predate the event. See the [business brief](public/brief.html).
 
 ## Run and verify
 

@@ -56,3 +56,17 @@ test('corrupt saved content is reported and preserved until an explicit edit', a
   await page.getByRole('button', { name: 'Reset workspace' }).click();
   await expect(page.getByText('Saved in this browser')).toBeVisible();
 });
+
+test('retry a step without revealing the answer', async ({ page }) => {
+  await page.goto('/');
+  await page.getByText('Trace without prediction').click();
+  await page.getByLabel('New total').fill('1');
+  await page.getByLabel('Next i').fill('1');
+  await page.getByText('Check step').click();
+  await expect(page.getByText(/Add the current/)).toBeVisible();
+  await expect(page.getByText('0 / 5 steps')).toBeVisible();
+  await page.getByLabel('New total').fill('0');
+  await page.getByLabel('New total').press('Enter');
+  await expect(page.getByText('1 / 5 steps')).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+});

@@ -1,3 +1,4 @@
+import StepCoach from "./StepCoach";
 import {
   ArrowLeftIcon,
   ArrowRightIcon,
@@ -94,6 +95,10 @@ export default function TracePanel({
               "Start with total = 0. Check the condition before the first iteration."
             )}
           </div>
+          {config && result.steps[cursor] && (
+            <StepCoach key={cursor} config={config} row={result.steps[cursor]}
+              advance={() => setCursor(cursor + 1)} />
+          )}
           <figure className="trace-graph">
             <figcaption>Total after each revealed iteration</figcaption>
             <svg
