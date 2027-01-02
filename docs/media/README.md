@@ -1,3 +1,7 @@
+# StepCoach film
+
+`public/stepcoach.mp4`, January 2027: 2 minutes 50 seconds, 1920 × 1080, 30 pictures a second, H.264 with music. The page in it is the real app. A script moves the mouse and types, and every answer comes from the page. Nobody speaks. The captions are in the picture and in [stepcoach.srt](stepcoach.srt). A [description for people who cannot see the film](stepcoach-transcript.md) also gives the words that are drawn in the picture. How to film it again: [video/README.md](../../video/README.md).
+
 # LoopLens media package
 
 All files were recaptured from the redesigned local application on September 26, 2026. No product interface state was composited or fabricated. The recording is silent by design and includes burned English captions; matching subtitle and transcript files are included.

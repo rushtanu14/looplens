@@ -1,0 +1,27 @@
+# The StepCoach film in words
+
+For everyone who cannot see the film or its captions. Length: 2 minutes 50 seconds. Nobody speaks. The captions are part of the picture, and the music is instrumental.
+
+**0:00. The stair that is not there.** Night. A white ball climbs a staircase of lime cubes, one note for each step: a flat tile, then one, two, three and four cubes. The name StepCoach and the words "Loop practice for beginners in programming" stand in the corner. The ball jumps for a sixth step and falls through it. A dashed outline shows where the step would have been. "You expect one more stair. It isn’t there."
+
+**0:07. Fifteen or ten?** The light comes on. The ball lands on the floor and waits. A sentence: "Start at 0. Add every number below 5." Next to it stands the code that says the same. One after another, the matching parts light up: "Start at 0" and `i = 0`, "Add" and `total += i`, "every number" and `i += 1`, "below 5" and `i < 5`. Then two numbers: 15 for a beginner, in red, and 10 for the loop. "A beginner says 15. The loop gives 10."
+
+**0:20. What the code does.** "Each step adds the counter i to the total, then raises i by 1." Five steps rise one after another, with i under them: 0, 1, 2, 3, 4. The ball jumps onto each of them, slowly at first, and the total goes 0, 1, 3, 6, 10. "At 5 it stops. The total is 10."
+
+**0:30. Two slips, one answer.** Five dashed coral cubes appear as a sixth step. The total jumps to 15. "One step too many gives 15." The same five cubes fly over and land on top of the five steps, one on each. The total is still 15. "Every step one too high gives 15 too." The cubes fly back and forth once more. "Five too many. But which five? The answer can’t tell you."
+
+**0:43. StepCoach.** The real page opens around the code. A note in the corner says: "Left: the real page. Right side and frames: only in this film." On the right are the stairs, the ball and two big numbers, the total and the next i. "Debuggers show the next numbers. StepCoach asks you to predict them." The page comes closer. "Each step, you type the new total and the next i. Try 1 and 1." A 1 is typed into both fields, and Check step is pressed. The page answers: Add the current i to the old total before changing i. The total on the right turns red. "The hint gives the rule. The answer stays hidden."
+
+**1:01. Why it was wrong.** Two parts of the code are marked, one after the other: `i += 1`, then `total += i`. On the right stand the wrong stairs, all dashed, each with one red cube on top. "If you raise i first, every step is one too high." The marks change their order: `total += i`, then `i += 1`. "i is 0, so add 0 first. Then raise i." The total is changed to 0. The page shows 1 of 5 steps solved, the first stair appears, and the ball jumps onto it. "Right. The next step opens."
+
+**1:15. The second hint.** In the third step the total 3 is right and the next i, 2, is wrong. The page answers: Total is right. Add the signed step to the current i. On the right only the 2 turns red. "It knows: the total is right, the next i is off." The 2 is changed to 3. All five steps are solved, and the stairs are complete. The page says: Loop complete. Final total = 10. The condition is false at i = 5. "At the end it tells you: 5 is not below 5."
+
+**1:32. Two more exercises.** The menu changes to Count down and to Skip by two, each with its own dashed stairs. "Three exercises so far. Free, no account, works on a phone."
+
+**1:38. Is this a real problem?** A field of 556 white balls, one for each student. "A study in seven countries gave 556 students twelve questions on loops." 127 balls turn red and fall through the floor. "127 of them got four or fewer right." The large number 127 has a label: 23% of 556 students. The field fades, and the five lime steps stand there again. "In one question, many read < as ≤. That is one step too many." A sixth step appears beside them, dashed and red. Source on the screen: Lister and others, 2004. Then ten balls in a row take their place. "In another study, a debugger helped some students. Others still missed their mistake." Source on the screen: Hassan and Zilles, 2022, 10 interviews analyzed.
+
+**2:00. Who pays.** Six white balls stand for students, with $0 above them. "Free for students. Running the page costs almost nothing." A dark ball stands for a tutor. "Tutors could assign it between lessons." Above it appears $10 with a question mark, in outline. "A guess to test: tutors pay $10 a month for reusable exercise sets." All balls roll away. Users 0, sales 0, learning gains: an outlined question mark. "So far: no users, no sales. Learning gains: not measured yet."
+
+**2:17. The next steps.** One solid lime tile: "Today: the page works." Then three dashed steps, each higher than the one before. "Month 1: five tutors watch their students try it." "Month 2: does it help more than a debugger?" "Month 3: do two tutors pay and use it again? If not, rethink it."
+
+**2:34. The end.** The ball climbs the stairs again, by daylight, and stops on the last one. The name StepCoach and the address rushtanu14.github.io/looplens/?stepcoach. "New for this contest: a question at every step, and a hint for every wrong answer." "Built on LoopLens, from September, which asked only for the final total." Under the address: "Made by one student with OpenAI Codex. Film made with Claude." "Find the step that tripped you up."

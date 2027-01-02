@@ -1,0 +1,49 @@
+@font-face { font-family: "Geist"; font-weight: 400; src: url(/fonts/geist/files/geist-latin-400-normal.woff2); }
+@font-face { font-family: "Geist"; font-weight: 500; src: url(/fonts/geist/files/geist-latin-500-normal.woff2); }
+@font-face { font-family: "Geist"; font-weight: 600; src: url(/fonts/geist/files/geist-latin-600-normal.woff2); }
+@font-face { font-family: "Geist"; font-weight: 700; src: url(/fonts/geist/files/geist-latin-700-normal.woff2); }
+@font-face { font-family: "Geist Mono"; font-weight: 400; src: url(/fonts/geist-mono/files/geist-mono-latin-400-normal.woff2); }
+@font-face { font-family: "Geist Mono"; font-weight: 500; src: url(/fonts/geist-mono/files/geist-mono-latin-500-normal.woff2); }
+@font-face { font-family: "Geist Mono"; font-weight: 600; src: url(/fonts/geist-mono/files/geist-mono-latin-600-normal.woff2); }
+:root { --page: rgb(237 244 243); --ink: #092131; --soft: #45586a; --lime: #c7f950; --coral: #d5533b; }
+* { box-sizing: border-box; margin: 0; }
+html, body { overflow: clip; background: var(--page); }
+#stage { position: relative; width: 1920px; height: 1080px; overflow: clip; background: var(--page); color: var(--ink); font-family: "Geist", sans-serif; }
+.fill { position: absolute; inset: 0; display: block; width: 1920px; height: 1080px; }
+.app { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+iframe { display: block; border: 0; }
+.arrow { position: absolute; left: 0; top: 0; z-index: 40; pointer-events: none; transform-origin: 8px 4px; filter: drop-shadow(0 3px 5px rgb(9 33 49 / 0.3)); }
+.caption { position: absolute; z-index: 30; pointer-events: none; visibility: hidden; font-weight: 600; letter-spacing: -0.022em; text-wrap: balance; }
+.caption span { display: inline-block; }
+
+.caption.low { left: 110px; right: 110px; bottom: 74px; font-size: 62px; line-height: 1.14; }
+#stage.night { background: #05080c; }
+.caption.night { color: #eef6f6; }
+.caption.left { left: 120px; top: 410px; width: 800px; font-size: 76px; line-height: 1.12; text-wrap: pretty; }
+.caption.left.third { top: 580px; }
+.caption.ink { left: 110px; top: 84px; font-size: 80px; line-height: 1.16; }
+.caption .meant { background: var(--lime); box-shadow: -0.14em 0 var(--lime), 0.14em 0 var(--lime); }
+.caption.aside { left: 112px; top: 590px; font-size: 38px; line-height: 1.3; font-weight: 500; letter-spacing: 0; color: var(--soft); }
+.name { position: absolute; left: 0; top: 0; z-index: 5; color: #eef6f6; }
+.name b { display: block; font-size: 66px; line-height: 1; letter-spacing: -0.05em; }
+.name span { display: block; margin-top: 16px; font-size: 42px; line-height: 1.2; font-weight: 500; letter-spacing: -0.015em; color: #a9bcc4; }
+.caption .strong { font-family: "Geist Mono", monospace; font-weight: 600; color: var(--ink); background: var(--lime); border-radius: 10px; padding: 0 0.22em; }
+.counter { position: absolute; left: 0; top: 0; z-index: 5; }
+.counter small { display: block; font: 500 40px/1 "Geist Mono", monospace; color: var(--soft); }
+.counter b { display: inline-block; transform-origin: 0 60%; font: 600 190px/1.05 "Geist Mono", monospace; letter-spacing: -0.06em; }
+.counter.wrong b { color: var(--coral); }
+.foot { position: absolute; left: 0; top: 0; width: 80px; text-align: center; font: 600 44px/1 "Geist Mono", monospace; z-index: 5; }
+.foot.off { color: var(--coral); }
+.note { position: absolute; top: 34px; right: 110px; z-index: 5; text-align: right; font-size: 34px; line-height: 1.24; font-weight: 500; color: var(--soft); }
+.mark { position: absolute; left: 0; top: 0; z-index: 6; border: 5px solid #fff; border-radius: 12px; }
+.caption.right { left: 1010px; top: 300px; width: 860px; font-size: 80px; line-height: 1.12; }
+.mark.slip { border-color: #ff8467; }
+.caption.high { left: 110px; right: 110px; top: 84px; font-size: 62px; line-height: 1.14; }
+.caption.source { left: 110px; bottom: 84px; width: 760px; font-size: 38px; line-height: 1.3; font-weight: 500; letter-spacing: 0; color: var(--soft); }
+.counter.guess b { color: var(--page); -webkit-text-stroke: 9px var(--ink); paint-order: stroke fill; }
+.plate { position: absolute; left: 0; top: 0; z-index: 5; width: 372px; }
+.plate b { display: block; font: 600 36px/1.3 "Geist Mono", monospace; color: var(--soft); }
+.plate span { display: block; text-wrap: balance; font-size: 48px; line-height: 1.14; font-weight: 600; letter-spacing: -0.02em; }
+.title { position: absolute; left: 0; top: 0; z-index: 5; }
+.title h1 { font-size: 170px; line-height: 1; letter-spacing: -0.065em; font-weight: 700; }
+.title p { margin-top: 34px; font: 600 39px/1 "Geist Mono", monospace; letter-spacing: -0.03em; }

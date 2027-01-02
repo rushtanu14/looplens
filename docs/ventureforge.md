@@ -14,9 +14,9 @@ The coach checks each pair against the same simulation that draws the trace. It 
 
 ## Prior work and credits
 
-The simulator, final prediction, comparison, receipt export and [105-second walkthrough](https://youtu.be/P0cr0Nc_UkM) predate VentureForge. The video covers the original problem and workflow. Try the new coach in the live app.
+The simulator, its three loops with a general hint for each, final prediction, comparison, receipt export and [105-second LoopLens walkthrough](https://youtu.be/P0cr0Nc_UkM) predate VentureForge. The [StepCoach film](https://rushtanu14.github.io/looplens/stepcoach.mp4) is new. It shows the problem, the coach and who it is for.
 
-I am the solo entrant. I used OpenAI Codex to implement and test the coach and prepare the brief. The app uses React, TypeScript, Vite, Geist, Radix Icons and SVG. Tests use Vitest, Testing Library and Playwright. GitHub Pages hosts the site.
+I am the solo entrant. I used OpenAI Codex to implement and test the coach and prepare the brief. The film was made with Claude, from the script to the music, and its source is in [video](../video/README.md). The app uses React, TypeScript, Vite, Geist, Radix Icons and SVG. Tests use Vitest, Testing Library and Playwright. GitHub Pages hosts the site.
 
 ## Business model
 

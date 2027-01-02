@@ -61,6 +61,7 @@ The client-only design avoids server costs and keeps work on the current browser
 - [Demo script](docs/demo-script.md)
 - [Verification receipt](docs/verification.md)
 - [Actual screenshots and captioned walkthrough](docs/media/README.md)
+- [The StepCoach film and how to make it again](video/README.md)
 - [Credits and AI disclosure](docs/credits.md)
 
 The static Vite build uses relative asset URLs for a future GitHub Pages project site. `dist/` is generated output, not a claimed public deployment.

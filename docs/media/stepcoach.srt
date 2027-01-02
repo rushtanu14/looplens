@@ -1,0 +1,142 @@
+1
+00:00:04,000 --> 00:00:05,000
+You expect one more stair.
+
+2
+00:00:05,000 --> 00:00:07,050
+You expect one more stair.
+It isn’t there.
+
+3
+00:00:08,700 --> 00:00:15,600
+Start at 0. Add every number below 5.
+
+4
+00:00:15,800 --> 00:00:19,500
+A beginner says 15. The loop gives 10.
+
+5
+00:00:19,700 --> 00:00:25,700
+Each step adds the counter i to the total, then raises i by 1.
+
+6
+00:00:25,900 --> 00:00:29,600
+At 5 it stops. The total is 10.
+
+7
+00:00:30,000 --> 00:00:33,300
+One step too many gives 15.
+
+8
+00:00:33,600 --> 00:00:37,500
+Every step one too high gives 15 too.
+
+9
+00:00:37,800 --> 00:00:42,800
+Five too many. But which five? The answer can’t tell you.
+
+10
+00:00:44,100 --> 00:00:48,600
+Debuggers show the next numbers. StepCoach asks you to predict them.
+
+11
+00:00:48,900 --> 00:00:54,600
+Each step, you type the new total and the next i. Try 1 and 1.
+
+12
+00:00:56,900 --> 00:01:00,900
+The hint gives the rule. The answer stays hidden.
+
+13
+00:01:01,100 --> 00:01:06,000
+If you raise i first, every step is one too high.
+
+14
+00:01:06,100 --> 00:01:10,300
+i is 0, so add 0 first. Then raise i.
+
+15
+00:01:10,400 --> 00:01:13,200
+Right. The next step opens.
+
+16
+00:01:16,600 --> 00:01:21,200
+It knows: the total is right, the next i is off.
+
+17
+00:01:27,300 --> 00:01:31,800
+At the end it tells you: 5 is not below 5.
+
+18
+00:01:32,400 --> 00:01:37,200
+Three exercises so far. Free, no account, works on a phone.
+
+19
+00:01:38,700 --> 00:01:42,400
+A study in seven countries gave 556 students twelve questions on loops.
+
+20
+00:01:42,400 --> 00:01:43,900
+A study in seven countries gave 556 students twelve questions on loops.
+Lister and others, 2004
+
+21
+00:01:44,100 --> 00:01:47,700
+127 of them got four or fewer right.
+Lister and others, 2004
+
+22
+00:01:47,800 --> 00:01:53,200
+In one question, many read < as ≤. That is one step too many.
+Lister and others, 2004
+
+23
+00:01:53,500 --> 00:01:59,700
+In another study, a debugger helped some students. Others still missed their mistake.
+Hassan and Zilles, 2022. 10 interviews analyzed.
+
+24
+00:02:00,100 --> 00:02:04,100
+Free for students. Running the page costs almost nothing.
+
+25
+00:02:04,200 --> 00:02:07,300
+Tutors could assign it between lessons.
+
+26
+00:02:07,400 --> 00:02:12,600
+A guess to test: tutors pay $10 a month for reusable exercise sets.
+
+27
+00:02:12,700 --> 00:02:17,200
+So far: no users, no sales. Learning gains: not measured yet.
+
+28
+00:02:17,300 --> 00:02:19,700
+Today: the page works.
+
+29
+00:02:19,800 --> 00:02:23,900
+Month 1: five tutors watch their students try it.
+
+30
+00:02:24,000 --> 00:02:28,000
+Month 2: does it help more than a debugger?
+
+31
+00:02:28,100 --> 00:02:33,500
+Month 3: do two tutors pay and use it again? If not, rethink it.
+
+32
+00:02:33,800 --> 00:02:39,800
+New for this contest: a question at every step, and a hint for every wrong answer.
+
+33
+00:02:39,900 --> 00:02:44,800
+Built on LoopLens, from September, which asked only for the final total.
+Made by one student with OpenAI Codex. Film made with Claude.
+
+34
+00:02:44,800 --> 00:02:50,100
+Made by one student with OpenAI Codex. Film made with Claude.
+Find the step that tripped you up.

@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>StepCoach film</title><link rel="icon" href="data:,"><link rel="stylesheet" href="film.css"><div id="stage"></div>
+<script type="module">
+import { scenes } from './scenes.js'
+await Promise.all(['400', '500', '600', '700'].map((w) => document.fonts.load(`${w} 50px "Geist"`)).concat(['400', '500', '600'].map((w) => document.fonts.load(`${w} 50px "Geist Mono"`))))
+window.scenes = scenes.map(({ name, length }) => ({ name, length }))
+const scene = scenes.find((s) => s.name === location.hash.slice(1))
+if (scene) {
+  const draw = await scene.build(document.getElementById('stage'))
+  window.draw = async (t, seen = true) => { window.seen = seen; return (await draw(t)) ?? null }
+  await window.draw(0)
+}
+if (location.hash === '#score') window.score = (await import('./music.js')).score
+window.ready = true
+</script></html>

@@ -9,3 +9,4 @@ playwright-report/
 docs/media/raw/
 docs/media/*.mp4
 docs/media/render.log
+video/clips/
